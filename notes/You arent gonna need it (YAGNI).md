@@ -1,0 +1,1 @@
+principle which arose from [[Extreme programming (XP)|extreme programming]] that states a programmer should not add functionality until deemed necessary.

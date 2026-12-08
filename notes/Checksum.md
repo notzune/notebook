@@ -1,0 +1,1 @@
+a small-sized block of data derived from another block of digital data for the purpose of detecting errors that may have been introduced during its transmission or storage. 

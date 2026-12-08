@@ -1,0 +1,3 @@
+a way of writing [[Source code|code]] that involves an automated unit-level test case that fails, then writing just enough code to make the test pass, then [[Code refactoring|refactoring]] both the test code and production code, then repeating with another new test case.
+
+alternative approaches to writing automated tests is to write all of the production code before starting on the test code or to write all of the test code before starting on the production code. with TDD, both are written together, therefore shortening debugging time necessities.

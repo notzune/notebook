@@ -1,0 +1,1 @@
+software development methodology intended to improve software quality and responsiveness to changing customer requirements, as a type of agile software development, it advocates frequent releases in short development cycles, intended to improve productivity and introduce checkpoints at which new customer requirements can be adopted. 
